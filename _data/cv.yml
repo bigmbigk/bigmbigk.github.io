@@ -41,6 +41,7 @@
   contents:
     - title: Research Intern
       institution: TML Lab, POSTECH
+      institution_icon: fa-building-columns
       year: Aug 2024-Aug 2025
       description:
         - Advised by Prof. <a href="https://sangdon.github.io/">Sangdon Park</a>.
