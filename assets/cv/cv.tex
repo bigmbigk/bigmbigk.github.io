@@ -1,0 +1,115 @@
+% !TeX program = xelatex
+% !BIB program = biber
+% Build with latexmk -xelatex cv.tex (requires Biber and UnBatang).
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=20mm,vmargin=20mm]{geometry}
+\usepackage{fontspec,xcolor,enumitem}
+\setmainfont{TeX Gyre Termes}
+\newfontfamily\korean{UnBatang}
+\definecolor{accent}{HTML}{155A70}
+\usepackage[backend=biber,date=long,dateabbrev=false]{biblatex}
+\addbibresource{ponix.bib}
+\usepackage[colorlinks,urlcolor=accent,pdfauthor={Minseok Kim},pdftitle={Minseok Kim - Curriculum Vitae}]{hyperref}
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.4em,topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+\newcommand{\heading}[1]{\par\addvspace{14pt}%
+  {\color{accent}\Large\bfseries #1\par\vspace{3pt}\hrule}\vspace{6pt}}
+\newcommand{\fieldrow}[2]{\makebox[32mm][l]{\textbf{#1}}#2\par\smallskip}
+\newcommand{\entry}[2]{\par\addvspace{9pt}%
+  \parbox[t]{.77\linewidth}{\raggedright\bfseries #1}\hfill{\small #2}\par}
+\DeclareCiteCommand{\projecttitle}{}%
+  {\href{\thefield{url}}{\thefield{title}}}{}{}
+\DeclareCiteCommand{\preprint}{}%
+  {\printnames[given-family]{author}\addperiod\space
+   \printfield{howpublished}\addcomma\space\printdate\addperiod}{}{}
+
+\begin{document}
+{\Huge\bfseries Minseok Kim}\hfill
+\href{mailto:minseokk@postech.ac.kr}{minseokk@postech.ac.kr}\quad
+\href{https://bigmbigk.github.io/}{bigmbigk.github.io}\par
+\medskip
+My research focuses on building safe and reliable physical intelligence.
+
+\heading{Education}
+\entry{M.S. in Computer Science and Engineering}{Present}
+\emph{POSTECH}\par
+\begin{itemize}
+  \item TML Lab, advised by Prof. \href{https://sangdon.github.io/}{Sangdon Park}.
+\end{itemize}
+\entry{BS in Convergence IT Engineering \& Computer Science and Engineering}{Mar 2018-Aug 2025}
+\emph{POSTECH}\par
+\begin{itemize}
+  \item i-Lab Scholarship, including {\korean ₩}12,000,000 per year for three years and full funding for summer and fall study abroad.
+  \item GPA: 3.83/4.3.
+  \item Completed both majors in eight semesters. Took leave for military service, startup work, and industry roles.
+\end{itemize}
+\entry{UC Berkeley}{Fall 2018}
+\emph{Fall Study Abroad}\par
+\begin{itemize}
+  \item Fully funded by the i-Lab Scholarship (tuition, flights, housing, and living expenses).
+  \item Data Structure, Multivariable Calculus, Physics for Scientists and Engineers, and Directed Group Study for Undergraduates.
+\end{itemize}
+\entry{RISD}{Summer 2018}
+\emph{Summer Study Abroad}\par
+\begin{itemize}
+  \item Fully funded by the i-Lab Scholarship (tuition, flights, housing, and living expenses).
+  \item RISD in Rome: Artistic Practice in Public Space.
+\end{itemize}
+
+\heading{Experience}
+\entry{Research Intern}{Aug 2024-Aug 2025}
+\emph{TML Lab, POSTECH}\par
+\begin{itemize}
+  \item Advised by Prof. \href{https://sangdon.github.io/}{Sangdon Park}.
+  \item \href{https://bigmbigk.github.io/assets/pdf/better_history_lower_hallucination_poster.pdf}{Better History, Lower Hallucination: Dialogue History Curation for Hallucination Control}
+  \item \href{https://bigmbigk.github.io/assets/pdf/uncertainty_to_personalization_asr_poster.pdf}{From Uncertainty to Personalization: Efficient Online Fine-Tuning for ASR}
+\end{itemize}
+\entry{Research \& Backend Engineer}{Feb 2023-Jul 2024}
+\emph{CUPIST}\par
+\begin{itemize}
+  \item Designed, developed, deployed, and operated a chatbot system intended to build deeper and longer relationships with users.
+  \item Integrated image, video, and audio generation.
+  \item LLMs, TTS and STT, diffusion models, Hugging Face libraries, AWS, FastAPI, Docker, Kubernetes, and product and system design.
+\end{itemize}
+\entry{Intern}{Jan 2023-Feb 2023}
+\emph{AI Methods Team, Samsung Research}\par
+\begin{itemize}
+  \item Developed a deep learning system to detect and filter inappropriate digital human gestures in Unreal Engine.
+  \item Contributed to adapting a motion generation model for digital humans using Unreal Engine and PyTorch.
+\end{itemize}
+\newpage
+\entry{\href{https://8tharmy.korea.army.mil/site/about/katusa-soldier-program.asp}{KATUSA}}{Dec 2019-Jul 2021}
+\emph{ROK Army \& US Army}\par
+\begin{itemize}
+  \item Served in a US Army Combat Engineer Company and provided interpretation during joint field training exercises.
+  \item Received the \href{https://www.defense.gov/News/Releases/Release/Article/2245043/dod-recognition-for-qualifying-covid-19-operations-and-activities/}{Armed Forces Service Medal} for contributions to COVID-19 operations.
+\end{itemize}
+
+\heading{Research}
+\entry{\projecttitle{kim2026ponix}}{2026}
+\begin{itemize}
+  \item \preprint{kim2026ponix}
+\end{itemize}
+
+\heading{Activities}
+\entry{\href{https://bigmbigk.github.io/conversational-auto-biography-writing-framework/}{SONJU Project}}{}
+\begin{itemize}
+  \item Developed a conversational autobiography writing framework to preserve veterans\textquotesingle{} stories.
+  \item Collaborated with the Southern Gyeongbuk Veterans Affairs Office, Ministry of Patriots and Veterans Affairs ({\korean 국가보훈부} {\korean 경북남부보훈지청}).
+  \item Interviewed three Korean War veterans and wrote a biography of each.
+  \item Organized an event where local elementary school students read the biographies and sent thank-you letters to the veterans.
+  \item Received a commendation from the Director of the Southern Gyeongbuk Veterans Affairs Office.
+\end{itemize}
+\entry{Startup}{}
+\begin{itemize}
+  \item Led a team that placed second in the Startup Incubation Competition for Early Teams, organized by APGC at POSTECH.
+  \item Was a member of a separate startup team that secured support through multiple government programs.
+  \item Developed the frontend and backend of multiple minimum viable products (MVPs) to test product hypotheses.
+\end{itemize}
+
+\heading{Skills}
+\fieldrow{Languages}{Korean (native), English (fluent, TOEFL iBT 5.5, Aug 2026)}
+\fieldrow{Programming}{Python, C/C++, backend programming}
+\end{document}

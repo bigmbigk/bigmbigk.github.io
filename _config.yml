@@ -1,60 +1,85 @@
-title: Minseok Kim
-author:
-  name: Minseok Kim
-  email: minseokk@postech.ac.kr
-
-# Build settings
-
-# If you clone the Minima repo and build locally, use this setting.
-theme: minima
-
-# As of November 2023, GitHub Pages still uses Minima 2.5.1 (https://pages.github.com/versions/). 
-# If you want to use the latest Minima version on GitHub Pages, use the following setting and 
-# add a line comment on "theme: minima" above.
-#remote_theme: jekyll/minima
-
+title: blank
+first_name: Minseok
+last_name: Kim
+description: Research and projects by Minseok Kim.
+lang: en
+url: https://bigmbigk.github.io
+baseurl: ''
+include:
+- _pages
+exclude:
+- Gemfile
+- Gemfile.lock
+- LICENSE.txt
+- CODE_OF_CONDUCT.md
+- README.md
+- script/
+- vendor/
+navbar_fixed: true
+footer_fixed: false
+footer_text: Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+back_to_top: false
+search_enabled: false
+bib_search: false
+hide_publication_buttons: true
+max_width: 930px
+sass:
+  style: compressed
+  quiet_deps: true
+collections:
+  news:
+    output: false
+  projects:
+    output: false
 plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-
-# Theme-specific settings
-
-# If you want to link only specific pages in your header, use this and add the path to the pages
-# in order as they should show up.
-header_pages:
-  - blog.md
-
-# Minima specific settings, which are only available from Minima 3.0 onward.
-minima:
-  # Minima skin selection.
-  # Available skins are:
-  # classic	           Default, light color scheme.
-  # dark	             Dark variant of the classic skin.
-  # auto	             Adaptive skin based on the default classic and dark skins.
-  # solarized-light	   Light variant of solarized color scheme.
-  # solarized-dark	   Dark variant of solarized color scheme.
-  # solarized	         Adaptive skin for solarized color scheme skins.
-  skin: dark
-
-  # Set to `true` to show excerpts on the homepage.
-  #show_excerpts: false
-
-  # Minima date format.
-  # The default value is "%b %d, %Y" (e.g. Nov 14, 2023) 
-  # Refer to https://shopify.github.io/liquid/filters/date/ if you want to customize this.
-  #date_format: "%b-%d-%Y"
-
-  # Social Media Links
-  # Renders icons via Font Awesome Free webfonts CDN, based on ordered list of entries.
-  #
-  # Entry keys:
-  # * title    Tooltip rendered on hovering over icon.
-  # * icon     Font Awesome icon id. `github` corresponds to `fa-github`.
-  # * url      Full URL of social profile.
-  social_links:
-    - title: "GitHub"
-      icon: github
-      url: "https://github.com/bigmbigk"
-  #  - title: Jekyll at X (formerly Twitter)
-  #    icon: x-twitter
-  #    url: "https://x.com/jekyllrb"
+- jekyll-regex-replace
+- jekyll/scholar
+scholar:
+  style: apa
+  locale: en
+  source: "/_bibliography/"
+  bibliography: papers.bib
+  bibliography_template: bib
+  group_by: year
+  group_order: descending
+  query: "@*"
+  bibtex_filters:
+  - latex
+  - smallcaps
+  - superscript
+  last_name:
+  - Kim
+  first_name:
+  - Minseok
+enable_publication_thumbnails: true
+enable_darkmode: true
+enable_medium_zoom: true
+lazy_loading_images: true
+third_party_libraries:
+  jquery:
+    integrity:
+      js: sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=
+    url:
+      js: https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js
+    version: 3.6.0
+  mdb:
+    integrity:
+      css: sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=
+      css_map: sha256-iYYMNfsJdVZjvsebJulg09miBXM4/GMTJgv1u5EZFFM=
+      js: sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=
+      js_map: sha256-UPgyn4YNsT0khkBK5553QwhnlbTlU0aa+igyc6qP1bE=
+    url:
+      css: https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css
+      css_map: https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css.map
+      js: https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js
+      js_map: https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js.map
+    version: 4.20.0
+  google_fonts:
+    url:
+      fonts: https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap
+  medium_zoom:
+    integrity:
+      js: sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=
+    url:
+      js: https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js
+    version: 1.1.0
