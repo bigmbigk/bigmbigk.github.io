@@ -10,12 +10,15 @@ layout: default
           <a
             {% if page.cv_pdf contains '://' %}
               href="{{ page.cv_pdf }}"
+            {% elsif page.cv_pdf contains '/' %}
+              href="{{ page.cv_pdf | relative_url }}"
             {% else %}
               href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
             {% endif %}
             target="_blank"
             rel="noopener noreferrer"
             class="float-right"
+            aria-label="Open CV PDF"
           >
             <i class="fa-solid fa-file-pdf"></i>
           </a>
@@ -61,12 +64,15 @@ layout: default
           <a
             {% if page.cv_pdf contains '://' %}
               href="{{ page.cv_pdf }}"
+            {% elsif page.cv_pdf contains '/' %}
+              href="{{ page.cv_pdf | relative_url }}"
             {% else %}
               href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
             {% endif %}
             target="_blank"
             rel="noopener noreferrer"
             class="float-right"
+            aria-label="Open CV PDF"
           >
             <i class="fa-solid fa-file-pdf"></i>
           </a>
