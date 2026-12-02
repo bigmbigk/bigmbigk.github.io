@@ -1,6 +1,6 @@
 ---
-date: 2027-01-11
+date: 2026-08-19
 inline: true
 ---
 
-I will visit the University of Toronto with government funding from IITP! 🇨🇦
+I was selected for a government-funded program to visit the University of Toronto from January through June 2027! 🇨🇦
