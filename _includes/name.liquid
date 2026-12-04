@@ -1,0 +1,3 @@
+<strong class="font-weight-bold">{{ site.first_name | slice: 0, 1 }}</strong>{{ site.first_name | slice: 1, 100 }}
+{% if site.middle_name and site.middle_name != empty %}{{ site.middle_name }} {% endif -%}
+<strong class="font-weight-bold">{{ site.last_name | slice: 0, 1 }}</strong>{{ site.last_name | slice: 1, 100 }}

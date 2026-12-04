@@ -6,7 +6,7 @@
 \usepackage{fontspec,xcolor,enumitem}
 \setmainfont{TeX Gyre Termes}
 \newfontfamily\korean{UnBatang}
-\definecolor{accent}{HTML}{155A70}
+\definecolor{accent}{HTML}{80603C}
 \usepackage[backend=biber,date=long,dateabbrev=false]{biblatex}
 \addbibresource{ponix.bib}
 \usepackage[colorlinks,urlcolor=accent,pdfauthor={Minseok Kim},pdftitle={Minseok Kim - Curriculum Vitae}]{hyperref}
@@ -21,6 +21,7 @@
   \parbox[t]{.77\linewidth}{\raggedright\bfseries #1}\hfill{\small #2}\par}
 \DeclareCiteCommand{\projecttitle}{}%
   {\href{\thefield{url}}{\thefield{title}}}{}{}
+\DefineBibliographyStrings{english}{december = {Dec}}
 \DeclareCiteCommand{\preprint}{}%
   {\printnames[given-family]{author}\addperiod\space
    \printfield{howpublished}\addcomma\space\printdate\addperiod}{}{}
