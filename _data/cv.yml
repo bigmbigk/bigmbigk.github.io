@@ -51,9 +51,8 @@
       institution: CUPIST
       year: Feb 2023-Jul 2024
       description:
-        - Designed, developed, deployed, and operated a chatbot system intended to build deeper and longer relationships with users.
-        - Integrated image, video, and audio generation.
-        - LLMs, TTS and STT, diffusion models, Hugging Face libraries, AWS, FastAPI, Docker, Kubernetes, and product and system design.
+        - Designed, developed, deployed, and operated a companion chat agent intended to build deeper and longer relationships with users.
+        - Integrated image, video, and audio generation. Worked with LLMs, TTS, diffusion models, Hugging Face libraries, FastAPI, Docker, Kubernetes, AWS, and product and system design.
     - title: Intern
       institution: AI Methods Team, Samsung Research
       year: Jan 2023-Feb 2023
