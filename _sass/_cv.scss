@@ -89,6 +89,22 @@ a.btncv:hover {
   }
 }
 
+@media (max-width: 767.98px) {
+  .cv-timeline-row-aligned {
+    flex-direction: column;
+
+    .cv-timeline-date {
+      flex: none;
+      inset-inline-start: 0;
+    }
+
+    .cv-timeline-content {
+      flex: none;
+      width: 100%;
+    }
+  }
+}
+
 p.location {
   font-size: 0.7rem;
   white-space: nowrap;
