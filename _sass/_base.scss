@@ -752,27 +752,27 @@ footer.sticky-bottom {
       .preview {
       }
 
-      .abbr {
+      .publication-preview {
         margin-bottom: 0.5rem;
+      }
 
-        abbr {
-          display: inline-block;
-          background-color: var(--global-theme-color);
-          margin-bottom: 0.5rem;
-          color: var(--global-card-bg-color) !important;
+      .publication-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.25rem;
+      }
 
-          a {
-            color: white;
+      .publication-venue {
+        background-color: var(--global-theme-color);
+        color: var(--global-card-bg-color);
 
-            &:hover {
-              text-decoration: none;
-            }
+        a {
+          color: white;
+
+          &:hover {
+            text-decoration: none;
           }
-        }
-
-        .award {
-          color: var(--global-theme-color) !important;
-          border: 1px solid var(--global-theme-color);
         }
       }
 
