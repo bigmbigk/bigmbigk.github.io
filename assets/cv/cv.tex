@@ -18,20 +18,27 @@
 \newcommand{\heading}[1]{\par\addvspace{14pt}%
   {\color{accent}\Large\bfseries #1\par\vspace{3pt}\hrule}\vspace{6pt}}
 \newcommand{\fieldrow}[2]{\makebox[32mm][l]{\textbf{#1}}#2\par\smallskip}
+\newlength{\entrydatewidth}
 \newcommand{\entry}[2]{\par\addvspace{9pt}%
-  \parbox[t]{.77\linewidth}{\raggedright\bfseries #1}\hfill{\small #2}\par}
+  \settowidth{\entrydatewidth}{\small #2}%
+  \parbox[t]{\dimexpr\linewidth-\entrydatewidth-1em\relax}{\raggedright\bfseries #1}%
+  \hfill{\small #2}\par}
 \DeclareCiteCommand{\projecttitle}{}%
   {\href{\thefield{url}}{\thefield{title}}}{}{}
-\DefineBibliographyStrings{english}{december = {Dec}}
 \DeclareNameFormat{preprint-author}{%
+  \begingroup
+  \ifboolexpr{
+    test {\ifdefstring{\namepartgiven}{Minseok}} and
+    test {\ifdefstring{\namepartfamily}{Kim}}}
+    {\let\mkbibcompletenamegivenfamily\underline}{}%
   \usebibmacro{name:given-family}
     {\namepartfamily}{\namepartgiven}{\namepartprefix}{\namepartsuffix}%
+  \endgroup
   \ifitemannotation{equal}{\textsuperscript{*}}{}%
   \usebibmacro{name:andothers}}
 \DeclareCiteCommand{\preprint}{}%
   {\printnames[preprint-author]{author}\addperiod\space
-   \printfield{howpublished}\addcomma\space\printdate\addperiod
-   \iffieldundef{note}{}{\space\printfield{note}\addperiod}}{}{}
+   \printfield{howpublished}\addcomma\space\printdate\addperiod}{}{}
 
 \begin{document}
 {\Huge\bfseries Minseok Kim}\hfill
@@ -41,12 +48,12 @@
 My research focuses on building safe and reliable physical intelligence.
 
 \heading{Education}
-\entry{M.S. in Computer Science and Engineering}{Sep 2026-Present}
+\entry{M.S. in Computer Science and Engineering}{September 2026-Present}
 \emph{POSTECH}\par
 \begin{itemize}
   \item TML Lab, advised by Prof. \href{https://sangdon.github.io/}{Sangdon Park}.
 \end{itemize}
-\entry{BS in Convergence IT Engineering \& Computer Science and Engineering}{Mar 2018-Aug 2025}
+\entry{BS in Convergence IT Engineering \& Computer Science and Engineering}{February 2018-August 2025}
 \emph{POSTECH}\par
 \begin{itemize}
   \item i-Lab Scholarship, including {\korean ₩}12,000,000 per year for three years and full funding for summer and fall study abroad.
@@ -67,28 +74,28 @@ My research focuses on building safe and reliable physical intelligence.
 \end{itemize}
 
 \heading{Experience}
-\entry{Research Intern}{Aug 2024-Aug 2025}
+\entry{Research Intern}{August 2024-August 2025}
 \emph{TML Lab, POSTECH}\par
 \begin{itemize}
   \item Advised by Prof. \href{https://sangdon.github.io/}{Sangdon Park}.
   \item \href{https://bigmbigk.github.io/assets/pdf/better_history_lower_hallucination_poster.pdf}{Better History, Lower Hallucination: Dialogue History Curation for Hallucination Control}
   \item \href{https://bigmbigk.github.io/assets/pdf/uncertainty_to_personalization_asr_poster.pdf}{From Uncertainty to Personalization: Efficient Online Fine-Tuning for ASR}
 \end{itemize}
-\entry{Research \& Backend Engineer}{Feb 2023-Jul 2024}
+\entry{Research \& Backend Engineer}{February 2023-July 2024}
 \emph{CUPIST}\par
 \begin{itemize}
   \item Designed, developed, deployed, and operated a companion chat agent to foster deeper, longer-lasting relationships with users.
   \item Integrated text-to-speech for voice responses and diffusion models for image and video generation. Also contributed to product and system design.
   \item Worked with agents, large language models (LLMs), text-to-speech (TTS), diffusion models, Hugging Face libraries, FastAPI, Docker, Kubernetes, and AWS.
 \end{itemize}
-\entry{Intern}{Jan 2023-Feb 2023}
+\entry{Intern}{January 2023-February 2023}
 \emph{AI Methods Team, Samsung Research}\par
 \begin{itemize}
   \item Developed a deep learning system to detect and filter inappropriate digital human gestures in Unreal Engine.
   \item Contributed to adapting a motion generation model for digital humans using Unreal Engine and PyTorch.
 \end{itemize}
 \newpage
-\entry{\href{https://8tharmy.korea.army.mil/site/about/katusa-soldier-program.asp}{KATUSA}}{Dec 2019-Jul 2021}
+\entry{\href{https://8tharmy.korea.army.mil/site/about/katusa-soldier-program.asp}{KATUSA}}{December 2019-July 2021}
 \emph{ROK Army \& US Army}\par
 \begin{itemize}
   \item Served in a US Army Combat Engineer Company and provided interpretation during joint field training exercises.
@@ -96,11 +103,11 @@ My research focuses on building safe and reliable physical intelligence.
 \end{itemize}
 
 \heading{Research}
-\entry{\projecttitle{gwon2026shortbranching}}{2026}
+\entry{\projecttitle{gwon2026shortbranching}}{}
 \begin{itemize}
   \item \preprint{gwon2026shortbranching}
 \end{itemize}
-\entry{\projecttitle{kim2026ponix}}{2026}
+\entry{\projecttitle{kim2026ponix}}{}
 \begin{itemize}
   \item \preprint{kim2026ponix}
 \end{itemize}
@@ -122,6 +129,6 @@ My research focuses on building safe and reliable physical intelligence.
 \end{itemize}
 
 \heading{Skills}
-\fieldrow{Languages}{Korean (native), English (fluent, TOEFL iBT 5.5, Aug 2026)}
+\fieldrow{Languages}{Korean (native), English (fluent, TOEFL iBT 5.5, August 2026)}
 \fieldrow{Programming}{Python, C/C++, backend programming}
 \end{document}

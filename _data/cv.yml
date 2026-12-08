@@ -17,7 +17,7 @@
         - TML Lab, advised by Prof. <a href="https://sangdon.github.io/">Sangdon Park</a>.
     - title: BS in Convergence IT Engineering & Computer Science and Engineering
       institution: POSTECH
-      year: Mar 2018-Aug 2025
+      year: Feb 2018-Aug 2025
       description:
         - i-Lab Scholarship, including ₩12,000,000 per year for three years and full funding for summer and fall study abroad.
         - "GPA: 3.83/4.3."
@@ -71,13 +71,11 @@
   type: time_table
   contents:
     - title: '<a href="https://arxiv.org/abs/2612.08921">Short Branching: Revealing Early Resolvability in Software Engineering Agents</a>'
-      year: 2026
       description:
-        - 'Minjae Gwon<sup>*</sup>, Minseok Kim<sup>*</sup>, Taesoo Kim, and Sangdon Park. arXiv preprint, Dec 2026. <sup>*</sup> Equal contribution.'
+        - 'Minjae Gwon<sup>*</sup>, Minseok Kim<sup>*</sup>, Taesoo Kim, and Sangdon Park. arXiv preprint, December 2026.'
     - title: '<a href="https://bigmbigk.github.io/ponix/">PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models</a>'
-      year: 2026
       description:
-        - Minseok Kim and Sangdon Park. arXiv preprint, Dec 2026.
+        - Minseok Kim and Sangdon Park. arXiv preprint, December 2026.
 
 - title: Activities
   type: time_table
