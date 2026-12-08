@@ -12,12 +12,12 @@
   contents:
     - title: M.S. in Computer Science and Engineering
       institution: POSTECH
-      year: Sep 2026-Present
+      year: 2026-Present
       description:
         - TML Lab, advised by Prof. <a href="https://sangdon.github.io/">Sangdon Park</a>.
     - title: BS in Convergence IT Engineering & Computer Science and Engineering
       institution: POSTECH
-      year: Feb 2018-Aug 2025
+      year: 2018-2025
       description:
         - i-Lab Scholarship, including ₩12,000,000 per year for three years and full funding for summer and fall study abroad.
         - "GPA: 3.83/4.3."
@@ -42,27 +42,27 @@
     - title: Research Intern
       institution: TML Lab, POSTECH
       institution_icon: fa-building-columns
-      year: Aug 2024-Aug 2025
+      year: 2024-2025
       description:
         - Advised by Prof. <a href="https://sangdon.github.io/">Sangdon Park</a>.
         - '<a href="/assets/pdf/better_history_lower_hallucination_poster.pdf">Better History, Lower Hallucination: Dialogue History Curation for Hallucination Control</a>'
         - '<a href="/assets/pdf/uncertainty_to_personalization_asr_poster.pdf">From Uncertainty to Personalization: Efficient Online Fine-Tuning for ASR</a>'
     - title: Research & Backend Engineer
       institution: CUPIST
-      year: Feb 2023-Jul 2024
+      year: 2023-2024
       description:
         - Designed, developed, deployed, and operated a companion chat agent to foster deeper, longer-lasting relationships with users.
         - Integrated text-to-speech for voice responses and diffusion models for image and video generation. Also contributed to product and system design.
         - Worked with agents, large language models (LLMs), text-to-speech (TTS), diffusion models, Hugging Face libraries, FastAPI, Docker, Kubernetes, and AWS.
     - title: Intern
       institution: AI Methods Team, Samsung Research
-      year: Jan 2023-Feb 2023
+      year: 2023
       description:
         - Developed a deep learning system to detect and filter inappropriate digital human gestures in Unreal Engine.
         - Contributed to adapting a motion generation model for digital humans using Unreal Engine and PyTorch.
     - title: <a href="https://8tharmy.korea.army.mil/site/about/katusa-soldier-program.asp">KATUSA</a>
       institution: ROK Army & US Army
-      year: Dec 2019-Jul 2021
+      year: 2019-2021
       description:
         - Served in a US Army Combat Engineer Company and provided interpretation during joint field training exercises.
         - Received the <a href="https://www.defense.gov/News/Releases/Release/Article/2245043/dod-recognition-for-qualifying-covid-19-operations-and-activities/">Armed Forces Service Medal</a> for contributions to COVID-19 operations.
@@ -72,10 +72,10 @@
   contents:
     - title: '<a href="https://arxiv.org/abs/2612.08921">Short Branching: Revealing Early Resolvability in Software Engineering Agents</a>'
       description:
-        - 'Minjae Gwon<sup>*</sup>, Minseok Kim<sup>*</sup>, Taesoo Kim, and Sangdon Park. arXiv preprint, December 2026.'
+        - 'Minjae Gwon<sup>*</sup>, <u>Minseok Kim</u><sup>*</sup>, Taesoo Kim, and Sangdon Park. arXiv preprint, December 2026.'
     - title: '<a href="https://bigmbigk.github.io/ponix/">PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models</a>'
       description:
-        - Minseok Kim and Sangdon Park. arXiv preprint, December 2026.
+        - <u>Minseok Kim</u> and Sangdon Park. arXiv preprint, December 2026.
 
 - title: Activities
   type: time_table
