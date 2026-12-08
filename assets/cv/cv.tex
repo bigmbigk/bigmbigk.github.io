@@ -7,8 +7,9 @@
 \setmainfont{TeX Gyre Termes}
 \newfontfamily\korean{UnBatang}
 \definecolor{accent}{HTML}{80603C}
-\usepackage[backend=biber,date=long,dateabbrev=false]{biblatex}
+\usepackage[backend=biber,date=long,dateabbrev=false,maxcitenames=4]{biblatex}
 \addbibresource{ponix.bib}
+\addbibresource{short-branching.bib}
 \usepackage[colorlinks,urlcolor=accent,pdfauthor={Minseok Kim},pdftitle={Minseok Kim - Curriculum Vitae}]{hyperref}
 \pagestyle{empty}
 \raggedright
@@ -22,9 +23,15 @@
 \DeclareCiteCommand{\projecttitle}{}%
   {\href{\thefield{url}}{\thefield{title}}}{}{}
 \DefineBibliographyStrings{english}{december = {Dec}}
+\DeclareNameFormat{preprint-author}{%
+  \usebibmacro{name:given-family}
+    {\namepartfamily}{\namepartgiven}{\namepartprefix}{\namepartsuffix}%
+  \ifitemannotation{equal}{\textsuperscript{*}}{}%
+  \usebibmacro{name:andothers}}
 \DeclareCiteCommand{\preprint}{}%
-  {\printnames[given-family]{author}\addperiod\space
-   \printfield{howpublished}\addcomma\space\printdate\addperiod}{}{}
+  {\printnames[preprint-author]{author}\addperiod\space
+   \printfield{howpublished}\addcomma\space\printdate\addperiod
+   \iffieldundef{note}{}{\space\printfield{note}\addperiod}}{}{}
 
 \begin{document}
 {\Huge\bfseries Minseok Kim}\hfill
@@ -89,6 +96,10 @@ My research focuses on building safe and reliable physical intelligence.
 \end{itemize}
 
 \heading{Research}
+\entry{\projecttitle{gwon2026shortbranching}}{2026}
+\begin{itemize}
+  \item \preprint{gwon2026shortbranching}
+\end{itemize}
 \entry{\projecttitle{kim2026ponix}}{2026}
 \begin{itemize}
   \item \preprint{kim2026ponix}

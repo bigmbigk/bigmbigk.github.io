@@ -70,6 +70,10 @@
 - title: Research
   type: time_table
   contents:
+    - title: '<a href="https://arxiv.org/abs/2612.08921">Short Branching: Revealing Early Resolvability in Software Engineering Agents</a>'
+      year: 2026
+      description:
+        - 'Minjae Gwon<sup>*</sup>, Minseok Kim<sup>*</sup>, Taesoo Kim, and Sangdon Park. arXiv preprint, Dec 2026. <sup>*</sup> Equal contribution.'
     - title: '<a href="https://bigmbigk.github.io/ponix/">PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models</a>'
       year: 2026
       description:
